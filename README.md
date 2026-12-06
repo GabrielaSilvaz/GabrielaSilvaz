@@ -44,12 +44,7 @@
 ### `> system.stats()`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GabrielaSilvaz&show_icons=true&locale=pt-br&bg_color=000000&title_color=00FF41&text_color=7CFC9A&icon_color=00FF41&border_color=00FF41"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielaSilvaz&layout=compact&locale=pt-br&bg_color=000000&title_color=00FF41&text_color=7CFC9A&border_color=00FF41"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=GabrielaSilvaz&bg_color=000000&color=7CFC9A&line=00FF41&point=FFFFFF&area=true&area_color=003b00&hide_border=false&border_color=00FF41" width="100%"/>
+  <img src="./stats.svg" width="100%" alt="Estatísticas do GitHub"/>
 </div>
 
 ---
