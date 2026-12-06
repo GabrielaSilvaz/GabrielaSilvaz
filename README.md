@@ -8,19 +8,9 @@
 
 </div>
 
-```bash
-gabi@matrix:~$ whoami
-> Gabi — automatizo documentos e relatórios com código
-
-gabi@matrix:~$ cat sobre_mim.txt
-> [■] Estudando Python e integração com CRM
-> [■] Reaproveitando hardware velho: notebooks, servidores, tocador de CD
-> [■] Montando criaturinhas com Arduino
-> [■] Fora da tela: zines, stickers e arte
-
-gabi@matrix:~$ echo $STATUS
-> online e aprendendo_
-```
+<div align="center">
+<img src="./terminal.svg" width="100%" alt="gabi@matrix:~$ whoami — Gabi, automatizo documentos e relatórios com código"/>
+</div>
 
 ---
 
