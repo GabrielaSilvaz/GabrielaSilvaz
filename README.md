@@ -64,6 +64,6 @@
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003b00,100:000000&height=60&text=%3E%20conex%C3%A3o%20encerrada_&fontSize=20&fontColor=00FF41" width="100%"/>
+<img src="./footer.svg" width="100%" alt="> conexão encerrada"/>
 
 </div>
