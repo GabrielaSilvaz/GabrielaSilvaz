@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:003b00,100:000000&height=140&text=%3E%20GABI_&fontSize=56&fontColor=00FF41&fontAlign=50&fontAlignY=55&animation=twinkling" width="100%"/>
+<img src="./banner.svg" width="100%" alt="Gabriela Silva"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=20&duration=3000&pause=800&color=00FF41&center=true&vCenter=true&width=600&lines=Wake+up%2C+Neo...;%3E+inicializando+sistema...;%3E+automatizando+o+que+d%C3%A1+pra+automatizar;%3E+python+%7C+arduino+%7C+linux;%3E+acesso+concedido_" alt="Typing SVG" />
 
