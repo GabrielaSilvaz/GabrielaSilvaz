@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" width="900" height="470" role="img" aria-label="Estatísticas do GitHub de GabrielaSilvaz">
+<defs><clipPath id="clip"><rect width="900" height="470" rx="6"/></clipPath></defs>
+<style>
+  text { font-family: 'Share Tech Mono','JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size:17px; white-space:pre; }
+  .u { fill:#00ff41; font-weight:700; }
+  .k { fill:#00ff41; font-weight:700; }
+  .p { fill:#9198a1; }
+  .c { fill:#f0f6fc; }
+  .o { fill:#d1d7e0; }
+  .art { fill:#00ff41; font-size:18px; }
+  .a { animation: show .01s linear both; }
+  @keyframes show { from { opacity:0 } to { opacity:1 } }
+  @keyframes typ { 0% { clip-path: inset(0 34.78% 0 0) } 100% { clip-path: inset(0 0 0 0) } }
+</style>
+<g clip-path="url(#clip)">
+  <rect width="900" height="470" fill="#151b23"/>
+  <rect width="900" height="36" fill="#0d1117"/>
+  <line x1="0" y1="36" x2="900" y2="36" stroke="#3d444d"/>
+  <circle cx="22" cy="18" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="18" r="6" fill="#febc2e"/>
+  <circle cx="62" cy="18" r="6" fill="#28c840"/>
+  <text x="450.0" y="23" text-anchor="middle" style="font-size:13px" fill="#9198a1">gabi@matrix: ~ — neofetch</text>
+  <text x="884" y="23" text-anchor="end" style="font-size:12px" fill="#656c76">atualizado 06/12/2026</text>
+  <text x="32" y="74" class="a" style="animation:show .01s .3s both, typ .5s steps(8) .6s both"><tspan class="u">gabi@matrix</tspan><tspan class="p">:~$ </tspan><tspan class="c">neofetch</tspan></text><text x="40" y="116" class="art a" style="animation-delay:1.30s">   ▄▄▄▄▄▄▄▄▄   </text><text x="40" y="138" class="art a" style="animation-delay:1.30s">  █ ▄▄▄▄▄▄▄ █  </text><text x="40" y="160" class="art a" style="animation-delay:1.30s">  █ █ &gt;_  █ █  </text><text x="40" y="182" class="art a" style="animation-delay:1.30s">  █ █     █ █  </text><text x="40" y="204" class="art a" style="animation-delay:1.30s">  █ ▀▀▀▀▀▀▀ █  </text><text x="40" y="226" class="art a" style="animation-delay:1.30s">   ▀▀▀▀█▀▀▀▀   </text><text x="40" y="248" class="art a" style="animation-delay:1.30s">    ▄▄▄█▄▄▄    </text><text x="300" y="104" class="a" style="animation-delay:1.30s"><tspan class="u">gabi</tspan><tspan class="p">@</tspan><tspan class="u">matrix</tspan></text><text x="300" y="124" class="p a" style="animation-delay:1.30s">──────────────────────────</text><text x="300" y="144" class="a" style="animation-delay:1.42s"><tspan class="k">os</tspan><tspan class="p">: </tspan><tspan class="o">GitHub</tspan></text><text x="300" y="170" class="a" style="animation-delay:1.54s"><tspan class="k">desde</tspan><tspan class="p">: </tspan><tspan class="o">2025</tspan></text><text x="300" y="196" class="a" style="animation-delay:1.66s"><tspan class="k">repos</tspan><tspan class="p">: </tspan><tspan class="o">3</tspan></text><text x="300" y="222" class="a" style="animation-delay:1.78s"><tspan class="k">estrelas</tspan><tspan class="p">: </tspan><tspan class="o">0</tspan></text><text x="300" y="248" class="a" style="animation-delay:1.90s"><tspan class="k">seguidores</tspan><tspan class="p">: </tspan><tspan class="o">6</tspan></text><text x="300" y="274" class="a" style="animation-delay:2.02s"><tspan class="k">commits</tspan><tspan class="p">: </tspan><tspan class="o">94 (último ano)</tspan></text><text x="300" y="300" class="a" style="animation-delay:2.14s"><tspan class="k">pull requests</tspan><tspan class="p">: </tspan><tspan class="o">0</tspan></text><text x="300" y="326" class="a" style="animation-delay:2.26s"><tspan class="k">issues</tspan><tspan class="p">: </tspan><tspan class="o">0</tspan></text><text x="300" y="352" class="a" style="animation-delay:2.38s"><tspan class="k">contribuições</tspan><tspan class="p">: </tspan><tspan class="o">97 (último ano)</tspan></text><g class="a" style="animation-delay:2.58s"><clipPath id="bar"><rect x="32" y="390" width="836" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="32.0" y="390" width="517.4" height="10" fill="#e34c26"/><rect x="548.9" y="390" width="219.4" height="10" fill="#663399"/><rect x="767.7" y="390" width="100.8" height="10" fill="#3572A5"/></g></g><g class="a" style="animation-delay:2.68s"><circle cx="40" cy="421" r="5" fill="#e34c26"/><text x="54" y="426"><tspan class="o">HTML</tspan><tspan class="p"> 61.8%</tspan></text></g><g class="a" style="animation-delay:2.78s"><circle cx="460" cy="421" r="5" fill="#663399"/><text x="474" y="426"><tspan class="o">CSS</tspan><tspan class="p"> 26.2%</tspan></text></g><g class="a" style="animation-delay:2.88s"><circle cx="40" cy="447" r="5" fill="#3572A5"/><text x="54" y="452"><tspan class="o">Python</tspan><tspan class="p"> 12.0%</tspan></text></g>
+</g>
+<rect x="0.5" y="0.5" width="899" height="469" rx="6" fill="none" stroke="#3d444d"/>
+</svg>
