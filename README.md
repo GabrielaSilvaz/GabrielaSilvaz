@@ -59,8 +59,8 @@
 <div align="center">
 
 <!-- Coloque seus links reais aqui, ou apague os que não usar -->
-<a href="mailto:SEU-EMAIL"><img src="https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41"/></a>
-<a href="https://www.linkedin.com/in/SEU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41"/></a>
+<a href="mailto:gabrielasilvaz164@gmail.com"><img src="https://img.shields.io/badge/E--mail-000000?style=for-the-badge&logo=gmail&logoColor=00FF41"/></a>
+<a href="https://www.linkedin.com/in/gabriela-silva-53177a2a9"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00FF41"/></a>
 
 <br/><br/>
 
