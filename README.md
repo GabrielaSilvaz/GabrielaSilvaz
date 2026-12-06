@@ -20,8 +20,8 @@
 |---|---|
 | [`dashboards/`](https://github.com/GabrielaSilvaz/Dashboards) | Meus projetos de dashboards |
 | [`new-natal/`](https://github.com/GabrielaSilvaz/New-Natal) | Meu site pessoal bobo |
-| `batata/` | Site da minha amiga Batata (em construção) |
-| [`ja-foi-meu/`](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) | Já Foi Meu: brechó online com curadoria |
+| `batata/` | Site da minha amiga para comissão de artes digitais |
+| [`ja-foi-meu/`](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) | Já Foi Meu: loja online com curadoria |
 
 ---
 
