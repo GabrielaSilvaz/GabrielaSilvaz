@@ -18,12 +18,10 @@
 
 | 📁 Projeto | ⚙️ O que é |
 |---|---|
-| `relatorio_auto.py` | App em Python que gera relatórios técnicos a partir dos dados do cliente |
-| `projeto_matrix/neo` | IA companheira com memória que vive no PC e no celular |
-| `arduino_pet/` | Bichinho virtual estilo Tamagotchi com LEDs, buzzer e sensores |
-| `home_server/` | Servidor doméstico pra arquivos, mídia e hospedagem |
-| `cd_player/` | Máquina dedicada rodando Q4OS só pra ouvir CDs |
-| `sites/` | Sites sob encomenda, começando por um de comissões de arte |
+| [`dashboards/`](https://github.com/GabrielaSilvaz/Dashboards) | Meus projetos de dashboards |
+| [`new-natal/`](https://github.com/GabrielaSilvaz/New-Natal) | Meu site pessoal bobo |
+| `batata/` | Site da minha amiga Batata (em construção) |
+| [`ja-foi-meu/`](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) | Já Foi Meu: brechó online com curadoria |
 
 ---
 
