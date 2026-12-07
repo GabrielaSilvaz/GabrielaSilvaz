@@ -19,9 +19,9 @@
 | 📁 Projeto | ⚙️ O que é | 🔗 Link |
 |---|---|---|
 | [`dashboards/`](https://github.com/GabrielaSilvaz/Dashboards) | Meus projetos de dashboards | [ver online](https://gabrielasilvaz.github.io/Dashboards) |
-| [`new-natal/`](https://github.com/GabrielaSilvaz/New-Natal) | Meu site pessoal bobo | — |
+| [`new-natal/`](https://github.com/GabrielaSilvaz/New-Natal) | Meu site pessoal bobo | [Ver Online](https://gabrielasilvaz.github.io/New-Natal/) |
 | [`Yukoo/`](https://github.com/GabrielaSilvaz/Yukoo-Site) | Site da minha amiga para comissão de artes digitais | — |
-| [`ja-foi-meu/`](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) | Já Foi Meu: loja online com curadoria | [ver online](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) |
+| [`ja-foi-meu/`](https://github.com/GabrielaSilvaz/Ja_foi_meu) | Já Foi Meu: loja online com curadoria | [ver online](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) |
 
 ---
 
