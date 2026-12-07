@@ -16,9 +16,9 @@
 
 ### `> ls ~/projetos`
 
-| 📁 Projeto | ⚙️ O que é |
+| 📁 Projeto | ⚙️ O que é |  Link |
 |---|---|
-| [`dashboards/`](https://github.com/GabrielaSilvaz/Dashboards) | Meus projetos de dashboards |
+| [`dashboards/`](https://github.com/GabrielaSilvaz/Dashboards) | Meus projetos de dashboards | https://gabrielasilvaz.github.io/Dashboards ||
 | [`new-natal/`](https://github.com/GabrielaSilvaz/New-Natal) | Meu site pessoal bobo |
 | [`Yukoo/`](https://github.com/GabrielaSilvaz/Yukoo-Site) | Site da minha amiga para comissão de artes digitais |
 | [`ja-foi-meu/`](https://hospedagem-9fnokrq2g-ja-foi-meu.vercel.app/) | Já Foi Meu: loja online com curadoria |
